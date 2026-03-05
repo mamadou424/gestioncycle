@@ -1,0 +1,125 @@
+/* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: antiquewhite;
+    padding: 40px;
+    color: blueviolet;
+}
+
+/* TITRES */
+h2 {
+    margin-bottom: 20px;
+    color: blueviolet;
+}
+
+/* BOUTON AJOUT */
+.btnAdd {
+    background-color: aqua;
+    color: cornsilk;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.btnAdd:hover {
+    background-color: aquamarine;
+}
+
+/* TABLE */
+table{
+    width: 60%;
+    border-collapse: collapse;
+    background-color: azure;
+    box-shadow: 0 0 10px cornflowerblue(0,0,0,0.1);
+}
+
+table th {
+    background-color: darkorange;
+    color: aliceblue;
+    padding: 10px;
+    text-align: center;
+}
+
+table td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid cornsilk;
+}
+
+/*BOUTON ACTION */
+.btnEdit {
+    background-color: mediumorchid
+    Color: blanchedalmond;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer; 
+}
+
+.btnEdit:hover {
+    background-color:  mediumorchid;
+}
+
+.btnDelete {
+    background-color: brown;
+    color: aliceblue;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btnDelete:hover {
+background-color: aliceblue;
+}
+
+/* FORMULAIRES */
+form {
+    background-color: aliceblue;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 0 10px cornflowerblue(0,0,0,0.1);
+}
+
+input[type="text"] {
+    width: 100px;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid cornsilk;
+    border-radius: 4px;
+}
+
+button[type="submit"] {
+    background-color: chartreuse;
+    color: blanchedalmond;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background-color: aquamarine;
+}
+
+/* LIENS */
+a {
+    text-decoration: none;
+    color: dodgerblue;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+    
